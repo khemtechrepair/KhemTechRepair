@@ -12,8 +12,8 @@ We're a group of master technicians trying to make the world a better place - we
 
 
 
+<img width="734" height="168" alt="BOLD Black Logo" src="https://github.com/user-attachments/assets/23aafff1-e010-4218-83f1-19973ac20a63" />
 
-<img width="1920" height="379" alt="BLACK-KhemTech-Logo" src="https://github.com/user-attachments/assets/7b381834-f3f9-4431-a09b-983685aa759a" />
 
 
 
