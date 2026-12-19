@@ -11,10 +11,7 @@ We're a group of master technicians trying to make the world a better place - we
 <img width="1600" height="1040" alt="KhemTech-Cover-Photo-Apple-Business-Connect" src="https://github.com/user-attachments/assets/4aeb2601-06f7-4130-bca9-7303202ee4cb" />
 
 
-
-<img width="734" height="168" alt="BOLD Black Logo" src="https://github.com/user-attachments/assets/23aafff1-e010-4218-83f1-19973ac20a63" />
-
-
+<img width="754" height="168" alt="FINAL-Bold-BlackLogo" src="https://github.com/user-attachments/assets/0bb4c555-06ae-4417-b5ec-818e2cf4428f" />
 
 
 
