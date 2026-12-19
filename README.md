@@ -12,6 +12,7 @@ We're a group of master technicians trying to make the world a better place - we
 
 
 
+<img width="1920" height="379" alt="BLACK-KhemTech-Logo" src="https://github.com/user-attachments/assets/31ab7bf3-7653-4385-b6cc-c8205f3b49f5" />
 
 
 
